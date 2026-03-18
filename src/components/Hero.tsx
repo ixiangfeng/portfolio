@@ -6,7 +6,7 @@ type HeroProps = {
 
 export function Hero({
   name = '你的名字',
-  tagline = '我是一名前端开发者，专注于 React / TypeScript，热爱把复杂问题做成清晰好用的产品体验。',
+  tagline = '我是一名后端开发工程师，现在是一名 AI 应用工程师。',
   avatarSrc,
 }: HeroProps) {
   return (

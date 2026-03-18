@@ -5,7 +5,11 @@ import { Projects } from './components/Projects'
 function App() {
   return (
     <main className="min-h-screen">
-      <Hero name="CXH" avatarSrc={heroAvatar} />
+      <Hero
+        name="CXH"
+        tagline="我是一名后端开发工程师，现在是一名 AI 应用工程师。"
+        avatarSrc={heroAvatar}
+      />
       <Projects />
     </main>
   )
